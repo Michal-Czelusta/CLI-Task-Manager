@@ -16,7 +16,7 @@ class Task:
                 f"Title : {self.title}\n"
                 f"Priority : {self.priority}\n"
                 f"Done: {self.done}\n"
-                f"Created at: {self.created_at}")
+                f"Created at: {self.created_at}\n")
 
     @classmethod
     def from_dict(cls, data):
