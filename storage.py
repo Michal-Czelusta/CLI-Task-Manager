@@ -22,6 +22,3 @@ def load_tasks():
 
     tasks = [Task.from_dict(item) for item in tasks_as_dicts]
     return tasks
-
-wczytane = load_tasks()
-print(wczytane)
