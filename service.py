@@ -9,3 +9,11 @@ def add_task(title,priority="medium"):
     save_tasks(tasks_list)
     return new_task
 
+def list_tasks(done=None, priority=None):
+    tasks_list = load_tasks()
+    if done and priority is None:
+        return tasks_list
+    elif done and priority is not None:
+        filtered_list = [item for item in tasks_list]
+
+
