@@ -11,9 +11,8 @@ def add_task(title,priority="medium"):
 
 def list_tasks(done=None, priority=None):
     tasks_list = load_tasks()
-    if done and priority is None:
-        return tasks_list
-    elif done and priority is not None:
-        filtered_list = [item for item in tasks_list]
-
-
+    if done is not None:
+        tasks_list = [item for item in tasks_list if item.done == done]
+    if priority is not None:
+        tasks_list = [item for item in tasks_list if item.priority == priority]
+    return tasks_list
