@@ -16,3 +16,12 @@ def list_tasks(done=None, priority=None):
     if priority is not None:
         tasks_list = [item for item in tasks_list if item.priority == priority]
     return tasks_list
+
+def mark_done(task_id):
+    tasks_list = load_tasks()
+    for item in tasks_list:
+        if item.id == task_id:
+            item.done = True
+            save_tasks(tasks_list)
+            return item
+    raise ValueError(f"Task with ID {task_id} not found")
