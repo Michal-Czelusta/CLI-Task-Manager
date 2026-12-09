@@ -25,3 +25,12 @@ def mark_done(task_id):
             save_tasks(tasks_list)
             return item
     raise ValueError(f"Task with ID {task_id} not found")
+
+def delete_task(task_id):
+    tasks_list = load_tasks()
+    for item in tasks_list:
+        if item.id == task_id:
+            tasks_list.remove(item)
+            save_tasks(tasks_list)
+            return item
+    raise ValueError(f"Task with ID {task_id} not found")
