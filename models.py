@@ -9,7 +9,7 @@ class Task:
         self.created_at = created_at or datetime.datetime.now().isoformat()
 
     def __repr__(self):
-        return f"id = {self.id}\ntitle = {self.title}\npriority = {self.priority}\ndone = {self.done}\ncreated_at = {self.created_at}"
+        return f"id = {self.id} title = {self.title}, priority = {self.priority}, done = {self.done}, created_at = {self.created_at}"
 
     def __str__(self):
         return (f"ID : {self.id}\n"
